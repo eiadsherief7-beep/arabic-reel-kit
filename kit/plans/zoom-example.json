@@ -1,0 +1,11 @@
+{
+ "name": "zoom_example",
+ "hook": ["عد {المراحل}", "COUNT THE STAGES"],
+ "second": ["بدون {ولا قطع}", "NOT ONE CUT"],
+ "scenes": [
+  {"photo": "blockwork.jpg", "start": [735, 600], "hole": [[709, 684], [762, 689], [760, 786], [703, 785]]},
+  {"photo": "corridor.jpg", "start": [800, 450], "hole": [[706, 392], [889, 392], [892, 624], [706, 624]]},
+  {"photo": "villa_gate.jpg", "start": [805, 600], "hole": [[735, 667], [904, 667], [906, 985], [733, 985]]}
+ ],
+ "end": ["كم مرحلة {عديت؟}", "HOW MANY DID YOU COUNT?"]
+}

@@ -1,0 +1,56 @@
+{
+ "name": "names_example",
+ "hook": [
+  "٣ أسئلة.. {تعرف البناء؟}",
+  "3 QUESTIONS.. DO YOU KNOW BUILDING?"
+ ],
+ "ask": [
+  "وش {اسم هذا}؟",
+  "WHAT IS THIS CALLED?"
+ ],
+ "last": [
+  "كم جاوبت {صح}؟",
+  "HOW MANY DID YOU GET RIGHT?"
+ ],
+ "things": [
+  {
+   "photo": "scaffold.jpg",
+   "x": 0.2,
+   "name": [
+    "سقالة",
+    "SCAFFOLDING"
+   ],
+   "spot": [
+    540,
+    900,
+    380
+   ]
+  },
+  {
+   "photo": "starter_bars.jpg",
+   "x": 0.5,
+   "name": [
+    "أشاير",
+    "STARTER BARS"
+   ],
+   "spot": [
+    540,
+    760,
+    330
+   ]
+  },
+  {
+   "photo": "formwork.jpg",
+   "x": 0.3,
+   "name": [
+    "شدّة خشب",
+    "TIMBER FORMWORK"
+   ],
+   "spot": [
+    540,
+    1050,
+    380
+   ]
+  }
+ ]
+}

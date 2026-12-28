@@ -1,0 +1,55 @@
+{
+ "name": "pause_example",
+ "photo": "finished.jpg",
+ "hook": [
+  "وقّف الفيديو.. {هذا نصيبك}",
+  "PAUSE THE VIDEO.. THIS IS YOURS"
+ ],
+ "end": [
+  "وش {طلع لك}؟",
+  "WHAT DID YOU GET?"
+ ],
+ "ask": "اكتبه {بالتعليقات}",
+ "cards": [
+  [
+   "مسبح",
+   "A POOL",
+   1
+  ],
+  [
+   "مجلس كبير",
+   "A BIG MAJLIS",
+   2
+  ],
+  [
+   "حديقة",
+   "A GARDEN",
+   3
+  ],
+  [
+   "سينما بيت",
+   "A HOME CINEMA",
+   4
+  ],
+  [
+   "مخزن كبير",
+   "A BIG STORE ROOM",
+   5
+  ],
+  [
+   "غرفة ملابس",
+   "A DRESSING ROOM",
+   6
+  ],
+  [
+   "شرفة",
+   "A BALCONY",
+   7
+  ],
+  [
+   "مصعد",
+   "A LIFT",
+   8
+  ]
+ ]
+}

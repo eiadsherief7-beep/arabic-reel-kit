@@ -1,0 +1,14 @@
+{
+ "name": "chat_example",
+ "hook": ["لما تسأل المقاول.. {متى يخلص؟}", "ASK YOUR CONTRACTOR: WHEN WILL IT FINISH?"],
+ "other_side": "المقاول",
+ "background": "slab.jpg",
+ "messages": [[0.72, "متى يخلص البيت؟", 1], [2.25, "أسبوعين إن شاء الله", 0], [3.95, "صار شهر.. وين وصلنا؟", 1], [5.75, "باقي شي بسيط", 0], [7.65, "ألو؟؟", 1]],
+ "days": [[2.95, 3.85, 1, 31], [6.35, 7.45, 31, 124], [8.65, 9.4, 124, 126]],
+ "typing": [[1.25, 2.25], [4.6, 5.0], [5.25, 5.75], [8.25, 8.65], [9.45, 9.9]],
+ "offline": 8.65,
+ "site_from": 10.3,
+ "site": [{"clip": "loader.mp4", "from": 0, "seconds": 1.2}, {"clip": "workers.mp4", "from": 3, "seconds": 1.2}, {"clip": "workers.mp4", "from": 8, "seconds": 2.4}],
+ "answer": [["لا تنتظر الرد.. {زور الموقع}", "DON'T WAIT FOR A REPLY. VISIT THE SITE"], ["شغلنا.. {قدام عينك}", "OUR WORK, IN FRONT OF YOUR EYES"]],
+ "end": ["منشن {واحد يبني بيته}", "TAG SOMEONE BUILDING A HOME"]
+}

@@ -1,0 +1,57 @@
+{
+ "name": "dominoes_example",
+ "hook": [
+  "تأخير {يوم واحد}",
+  "ONE DAY LATE"
+ ],
+ "fall": [
+  "والباقي {وقع وراه}",
+  "AND THE REST FELL AFTER IT"
+ ],
+ "plan": [
+  "إلا إذا في {خطة}",
+  "UNLESS THERE IS A PLAN"
+ ],
+ "ask": [
+  "اسأل عن {الجدول} قبل ما تبدأ",
+  "ASK FOR THE SCHEDULE BEFORE YOU START"
+ ],
+ "stages": [
+  {
+   "ar": "الحديد",
+   "en": "STEEL",
+   "photo": "steel.jpg"
+  },
+  {
+   "ar": "الصبّ",
+   "en": "CONCRETE",
+   "photo": "footings.jpg"
+  },
+  {
+   "ar": "الجدران",
+   "en": "WALLS",
+   "photo": "blockwork.jpg"
+  },
+  {
+   "ar": "الكهرباء",
+   "en": "POWER",
+   "photo": "empty_hall.jpg"
+  },
+  {
+   "ar": "البلاط",
+   "en": "TILES",
+   "photo": "empty_hall.jpg"
+  },
+  {
+   "ar": "الدهان",
+   "en": "PAINT",
+   "photo": "finished.jpg"
+  },
+  {
+   "ar": "المفتاح",
+   "en": "THE KEY",
+   "photo": "finished.jpg"
+  }
+ ],
+ "opening": "back 4.7 2.0 .85"
+}

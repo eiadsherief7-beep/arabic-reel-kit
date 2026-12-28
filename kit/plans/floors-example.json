@@ -1,0 +1,43 @@
+{
+ "name": "floors_example",
+ "hook": [
+  "اقرأ من {تحت لفوق}",
+  "READ FROM THE BOTTOM UP"
+ ],
+ "last": [
+  "كل بيت {يبدأ من تحت}",
+  "EVERY HOME STARTS FROM BELOW"
+ ],
+ "floors": [
+  {
+   "clip": "site_clip.mp4",
+   "at": 0,
+   "speed": 0.6,
+   "name": [
+    "الأساس",
+    "FOUNDATION"
+   ],
+   "shift": 75
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 2,
+   "speed": 0.5,
+   "name": [
+    "التشطيب",
+    "FINISHING"
+   ],
+   "shift": 80
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 1,
+   "speed": 0.6,
+   "name": [
+    "البيت",
+    "HOME"
+   ]
+  }
+ ],
+ "opening": "back 4.55 .5 .9"
+}

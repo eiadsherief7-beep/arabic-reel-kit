@@ -1,0 +1,63 @@
+{
+ "name": "differences_example",
+ "photo": "villa.jpg",
+ "view": [
+  118,
+  212,
+  930
+ ],
+ "changes": [
+  {
+   "box": [
+    478,
+    560,
+    530,
+    613
+   ],
+   "copy_from": [
+    0,
+    -55
+   ]
+  },
+  {
+   "box": [
+    556,
+    748,
+    614,
+    868
+   ]
+  },
+  {
+   "box": [
+    724,
+    370,
+    786,
+    434
+   ],
+   "copy_from": [
+    0,
+    -66
+   ]
+  }
+ ],
+ "real": {
+  "photo": "villa.jpg",
+  "x": 0.355
+ },
+ "hook": [
+  "فيه {٣ فروق}.. تلقاها؟",
+  "3 DIFFERENCES.. CAN YOU FIND THEM?"
+ ],
+ "go": [
+  "عندك {٧ ثواني}",
+  "YOU HAVE 7 SECONDS"
+ ],
+ "all": [
+  "لقيتهم {كلهم}؟",
+  "DID YOU FIND THEM ALL?"
+ ],
+ "last": [
+  "اللي يشوف التفاصيل.. {يبني صح}",
+  "WHO SEES DETAILS BUILDS RIGHT"
+ ]
+}

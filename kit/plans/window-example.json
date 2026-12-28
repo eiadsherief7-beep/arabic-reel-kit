@@ -1,0 +1,42 @@
+{
+ "name": "window_example",
+ "land": {
+  "photo": "land.jpg",
+  "eye": 590,
+  "x": 563
+ },
+ "building": {
+  "photo": "villa.jpg",
+  "eye": 815,
+  "left": 113,
+  "right": 972,
+  "ground_left": 1004,
+  "ground_right": 958,
+  "size": 0.735
+ },
+ "real": {
+  "photo": "villa.jpg",
+  "x": 0.355,
+  "zoom": 1.0
+ },
+ "hook": [
+  "هذي {أرضك}",
+  "THIS IS YOUR LAND"
+ ],
+ "lift": [
+  "ارفع {جوالك}",
+  "LIFT YOUR PHONE"
+ ],
+ "home": [
+  "وهذا {بيتك}",
+  "AND THIS IS YOUR HOME"
+ ],
+ "before": [
+  "شوفه {قبل ما ينبني}",
+  "SEE IT BEFORE IT IS BUILT"
+ ],
+ "last": [
+  "وإحنا {نبنيه}",
+  "AND WE BUILD IT"
+ ]
+}

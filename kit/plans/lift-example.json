@@ -1,0 +1,15 @@
+{
+ "name": "lift_example",
+ "hook": ["بيتك يبدأ {من تحت الأرض}", "YOUR HOME STARTS UNDERGROUND"],
+ "soil": {"file": "site_clip.mp4", "t": 17.0, "crop": [0.52, 1.0]},
+ "floors": [
+  {"file": "digging.jpg", "x": 0.30, "ar": "الحفر", "en": "EXCAVATION"},
+  {"file": "footings.jpg", "x": 0.52, "ar": "القواعد", "en": "FOOTINGS"},
+  {"file": "steel.jpg", "x": 0.55, "ar": "حديد التسليح", "en": "STEEL REINFORCEMENT"},
+  {"file": "blockwork.jpg", "x": 0.42, "ar": "بناء الطابوق", "en": "BUILDING THE WALLS"},
+  {"file": "finished.jpg", "x": 0.47, "ar": "{باب بيتك}", "en": "YOUR FRONT DOOR"}
+ ],
+ "tag": "مراحل حقيقية من مشاريعنا",
+ "end": ["أرسلها لواحد {عنده أرض}", "SEND IT TO SOMEONE WITH LAND"],
+ "site_sound": null
+}

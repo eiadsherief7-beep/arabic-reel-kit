@@ -1,0 +1,40 @@
+{
+ "name": "checklist_example",
+ "hook": [
+  "١٠ أشياء {قبل ما تستلم بيتك}",
+  "10 THINGS BEFORE YOU TAKE THE KEYS"
+ ],
+ "save": [
+  "احفظه.. {بتحتاجه}",
+  "SAVE IT, YOU WILL NEED IT"
+ ],
+ "items": [
+  {
+   "ar": "افتح وسكّر كل باب",
+   "clip": "site_clip.mp4",
+   "at": 0.5
+  },
+  {
+   "ar": "جرّب كل الشبابيك",
+   "photo": "finished.jpg"
+  },
+  {
+   "ar": "دق على البلاط واسمع",
+   "photo": "empty_hall.jpg",
+   "y": 0.7
+  },
+  {
+   "ar": "شغّل كل الحنفيات",
+   "photo": "blockwork.jpg"
+  },
+  {
+   "ar": "صب ماي وشوف وين يروح",
+   "photo": "footings.jpg"
+  },
+  {
+   "ar": "اطلب صور المواسير",
+   "photo": "steel.jpg",
+   "turn": 2
+  }
+ ]
+}

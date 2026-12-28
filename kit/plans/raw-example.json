@@ -1,0 +1,68 @@
+{
+ "name": "raw_example",
+ "clips": [
+  {
+   "clip": "site_clip.mp4",
+   "at": 0,
+   "len": 2.0
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 2,
+   "len": 1.2
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 3,
+   "len": 1.4
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 1,
+   "len": 1.5
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 2.5,
+   "len": 1.2
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 0.5,
+   "len": 3.4
+  }
+ ],
+ "lines": [
+  {
+   "text": [
+    "لا تصدّقنا.. {صدّق الكاميرا}",
+    "DON'T BELIEVE US.. BELIEVE THE CAMERA"
+   ],
+   "from": 0,
+   "size": 150
+  },
+  {
+   "text": [
+    "بدون {فلتر}",
+    "NO FILTER"
+   ],
+   "from": 1,
+   "size": 215
+  },
+  {
+   "text": [
+    "بدون {ذكاء اصطناعي}",
+    "NO AI"
+   ],
+   "from": 3
+  },
+  {
+   "text": [
+    "بس {شغل}",
+    "JUST WORK"
+   ],
+   "from": 4,
+   "size": 235
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "doors_example",
+ "hook": ["لا تفتح {هالباب}", "DON'T OPEN THIS DOOR"],
+ "opened": ["كل باب.. {مرحلة}", "EVERY DOOR IS A STAGE"],
+ "start": {"photo": "empty_hall.jpg", "horizon": 0.60, "far": 0.775, "y": 0.79, "width": 0.98, "dark": true},
+ "stages": [
+  {"photo": "footings.jpg", "horizon": 0.42, "far": 0.46, "x": 0.5, "y": 0.60, "width": 0.8, "ar": "القواعد", "en": "FOOTINGS"},
+  {"photo": "steel.jpg", "horizon": 0.41, "far": 0.45, "x": 0.5, "y": 0.60, "width": 0.8, "ar": "حديد التسليح", "en": "STEEL REINFORCEMENT"},
+  {"photo": "blockwork.jpg", "horizon": 0.72, "far": 0.755, "x": 0.5, "y": 0.86, "width": 0.8, "ar": "بناء الطابوق", "en": "BUILDING THE WALLS"}
+ ],
+ "last": {"photo": "finished.jpg", "horizon": 0.60, "far": 0.80, "ar": "وآخر باب {بيتك}", "en": "AND THE LAST DOOR IS HOME"},
+ "tag": "شغل حقيقي من مواقعنا",
+ "end": null,
+ "site_sound": null
+}

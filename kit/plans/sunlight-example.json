@@ -1,0 +1,44 @@
+{
+ "name": "sunlight_example",
+ "shots": [
+  {
+   "photo": "empty_hall.jpg",
+   "x": 0.45,
+   "sun": [
+    165,
+    215
+   ]
+  },
+  {
+   "photo": "blockwork.jpg"
+  },
+  {
+   "photo": "steel.jpg",
+   "sun": [
+    120,
+    190
+   ]
+  },
+  {
+   "photo": "finished.jpg"
+  }
+ ],
+ "lines": [
+  [
+   "أحلى وقت {بالموقع}",
+   "THE BEST TIME ON SITE"
+  ],
+  [
+   "لما الشمس {ترسم} على الجدار",
+   "WHEN THE SUN DRAWS ON THE WALL"
+  ],
+  [
+   "دقيقة هدوء {قبل الشغل}",
+   "A QUIET MINUTE BEFORE WORK"
+  ],
+  [
+   "وهذي {الفيلا}",
+   "AND THIS IS THE VILLA"
+  ]
+ ]
+}

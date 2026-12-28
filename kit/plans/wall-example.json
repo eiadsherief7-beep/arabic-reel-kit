@@ -1,0 +1,65 @@
+{
+ "name": "wall_example",
+ "hook": [
+  "سؤال واحد.. {يكشف أي مقاول}",
+  "ONE QUESTION EXPOSES ANY CONTRACTOR"
+ ],
+ "question": [
+  "وين {آخر مشروع} لك؟",
+  "WHERE IS YOUR LAST PROJECT?"
+ ],
+ "silence": [
+  "خذني {أشوفه}",
+  "TAKE ME TO SEE IT"
+ ],
+ "answer": [
+  "إحنا نجاوب {بالصور}",
+  "WE ANSWER WITH PICTURES"
+ ],
+ "cuts": [
+  {
+   "photo": "steel.jpg"
+  },
+  {
+   "photo": "footings.jpg"
+  },
+  {
+   "photo": "blockwork.jpg"
+  },
+  {
+   "photo": "empty_hall.jpg"
+  },
+  {
+   "photo": "finished.jpg"
+  },
+  {
+   "photo": "digging.jpg"
+  }
+ ],
+ "wall": [
+  "steel.jpg",
+  "footings.jpg",
+  "blockwork.jpg",
+  "empty_hall.jpg",
+  "finished.jpg",
+  "digging.jpg",
+  "steel.jpg",
+  "footings.jpg",
+  "blockwork.jpg",
+  "empty_hall.jpg",
+  "finished.jpg",
+  "digging.jpg",
+  "steel.jpg",
+  "footings.jpg",
+  "blockwork.jpg",
+  "empty_hall.jpg",
+  "finished.jpg",
+  "digging.jpg",
+  "steel.jpg",
+  "footings.jpg",
+  "blockwork.jpg",
+  "empty_hall.jpg",
+  "finished.jpg",
+  "digging.jpg"
+ ]
+}

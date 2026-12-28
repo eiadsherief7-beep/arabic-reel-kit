@@ -1,0 +1,46 @@
+{
+ "name": "count_example",
+ "photo": "footings.jpg",
+ "points": [
+  [
+   1200,
+   600,
+   240
+  ],
+  [
+   800,
+   600,
+   240
+  ],
+  [
+   400,
+   600,
+   240
+  ],
+  [
+   600,
+   560,
+   150
+  ]
+ ],
+ "hook": [
+  "كم {عامل} بهالصورة؟",
+  "HOW MANY WORKERS ARE IN THIS PICTURE?"
+ ],
+ "go": [
+  "عدّهم.. عندك {٥ ثواني}",
+  "COUNT THEM.. YOU HAVE 5 SECONDS"
+ ],
+ "all": [
+  "شفتهم {كلهم}؟",
+  "DID YOU SEE THEM ALL?"
+ ],
+ "last": [
+  "كل واحد منهم {يبني بيت}",
+  "EVERY ONE OF THEM BUILDS A HOME"
+ ],
+ "ask": [
+  "كم {عدّيت}؟",
+  "HOW MANY DID YOU COUNT?"
+ ]
+}

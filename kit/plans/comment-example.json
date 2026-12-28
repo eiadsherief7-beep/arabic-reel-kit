@@ -1,0 +1,65 @@
+{
+ "name": "comment_example",
+ "hook": [
+  "يقولون: {كلهم نفس الشي}",
+  "THEY SAY: THEY'RE ALL THE SAME"
+ ],
+ "comment": "كل المقاولين نفس الشي",
+ "smash": {
+  "ar": "شوف.. {وقول لي}",
+  "en": "LOOK. THEN TELL ME",
+  "shot": {
+   "photo": "steel.jpg"
+  }
+ },
+ "groups": [
+  {
+   "ar": "هذا {حديدنا}",
+   "en": "THIS IS OUR STEEL",
+   "shots": [
+    {
+     "photo": "steel.jpg",
+     "x": 0.4,
+     "zoom": 1.3
+    },
+    {
+     "photo": "empty_hall.jpg",
+     "turn": -2
+    }
+   ]
+  },
+  {
+   "ar": "هذي {قواعدنا}",
+   "en": "THESE ARE OUR FOUNDATIONS",
+   "shots": [
+    {
+     "photo": "footings.jpg"
+    },
+    {
+     "photo": "digging.jpg"
+    }
+   ]
+  },
+  {
+   "ar": "هذا {تشطيبنا}",
+   "en": "THIS IS OUR FINISHING",
+   "shots": [
+    {
+     "clip": "site_clip.mp4",
+     "at": 0.5
+    },
+    {
+     "photo": "blockwork.jpg"
+    }
+   ]
+  }
+ ],
+ "last": {
+  "ar": "احكم {بنفسك}",
+  "en": "JUDGE FOR YOURSELF",
+  "shot": {
+   "photo": "finished.jpg"
+  }
+ },
+ "opening": "back 2.62 2.0 .45"
+}

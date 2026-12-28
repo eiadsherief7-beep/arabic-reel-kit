@@ -1,0 +1,47 @@
+{
+ "name": "series_example_5",
+ "number": 5,
+ "episode": [
+  "الحلقة {٥ من ٦}",
+  "FROM SAND TO A HOME  ·  EPISODE 5 OF 6"
+ ],
+ "title": [
+  "الجدران",
+  "WALLS"
+ ],
+ "title_down": 0,
+ "fact": [
+  "المواسير أول.. {بعدين الجدار}",
+  "PIPES FIRST, THEN THE WALL"
+ ],
+ "series": [
+  "من رمل {إلى بيت}",
+  "FROM SAND TO A HOME"
+ ],
+ "next": [
+  "الحلقة الجاية: {التسليم}",
+  "LAST EPISODE: THE KEYS"
+ ],
+ "shots": [
+  {
+   "photo": "blockwork.jpg"
+  },
+  {
+   "photo": "steel.jpg"
+  },
+  {
+   "clip": "site_clip.mp4",
+   "at": 0.5
+  },
+  {
+   "photo": "empty_hall.jpg"
+  }
+ ],
+ "next_shot": {
+  "photo": "finished.jpg"
+ },
+ "site_sound": {
+  "clip": "site_clip.mp4",
+  "at": 0
+ }
+}

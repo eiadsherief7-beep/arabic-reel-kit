@@ -1,0 +1,28 @@
+{
+ "name": "house_example",
+ "hook": [
+  "بيت كامل في {١٠ ثواني}",
+  "A WHOLE HOUSE IN 10 SECONDS"
+ ],
+ "real": [
+  "بالواقع؟ {ياخذ وقته}",
+  "IN REAL LIFE? IT TAKES ITS TIME"
+ ],
+ "last": [
+  "وكل خطوة {لها وقتها}",
+  "EVERY STEP HAS ITS OWN TIME"
+ ],
+ "shots": [
+  {
+   "photo": "footings.jpg"
+  },
+  {
+   "photo": "blockwork.jpg"
+  },
+  {
+   "photo": "finished.jpg"
+  }
+ ],
+ "opening": "back 10.3 .1 .9",
+ "opening_label": "رسم توضيحي"
+}

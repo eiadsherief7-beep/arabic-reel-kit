@@ -1,0 +1,12 @@
+{
+ "name": "counter_example",
+ "hook": ["كم يكلّف {بناء بيتك؟}", "HOW MUCH WILL YOUR HOME COST?"],
+ "home": "villa.jpg", "home_x": 0.47,
+ "depends": ["يعتمد على {٣ أشياء}", "IT DEPENDS ON 3 THINGS"],
+ "reasons": [
+  {"photo": "land.jpg", "ar": "أرضك", "en": "YOUR LAND"},
+  {"photo": "slab_steel.jpg", "ar": "مساحتك", "en": "YOUR SPACE"},
+  {"photo": "marble.jpg", "ar": "تشطيبك", "en": "YOUR FINISHES"}
+ ],
+ "answer": ["أرسل مخططك {ونسعّره لك}", "SEND YOUR PLAN AND WE WILL PRICE IT"]
+}
